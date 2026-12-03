@@ -1,5 +1,19 @@
 [
   {
+    "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+    "published": "2026-12-03",
+    "publisher": "英伟达官方",
+    "bucket": "AI与科技前沿"
+  },
+  {
+    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+    "published": "2026-12-03",
+    "publisher": "英伟达官方",
+    "bucket": "AI与科技前沿"
+  },
+  {
     "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
     "published": "2026-12-02",
@@ -47,6 +61,13 @@
     "published": "2026-12-02",
     "publisher": "工业和信息化部",
     "bucket": "芯片与硬件"
+  },
+  {
+    "title": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
+    "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
+    "published": "2026-12-02",
+    "publisher": "英伟达官方",
+    "bucket": "AI与科技前沿"
   },
   {
     "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
