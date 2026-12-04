@@ -1,5 +1,19 @@
 [
   {
+    "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+    "url": "https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml",
+    "published": "2026-12-04",
+    "publisher": "中国证监会",
+    "bucket": "A股与政策"
+  },
+  {
+    "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+    "url": "https://www.csrc.gov.cn/csrc/c100028/c7675034/content.shtml",
+    "published": "2026-12-04",
+    "publisher": "中国证监会",
+    "bucket": "A股与政策"
+  },
+  {
     "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
     "published": "2026-12-03",
@@ -9,6 +23,13 @@
   {
     "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+    "published": "2026-12-03",
+    "publisher": "英伟达官方",
+    "bucket": "AI与科技前沿"
+  },
+  {
+    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
     "published": "2026-12-03",
     "publisher": "英伟达官方",
     "bucket": "AI与科技前沿"
