@@ -1,5 +1,12 @@
 [
   {
+    "title": "中际旭创：关于回购股份注销完成暨股份变动公告",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-07/1225712494.PDF",
+    "published": "2026-12-07",
+    "publisher": "巨潮资讯披露：中际旭创",
+    "bucket": "A股与公司公告"
+  },
+  {
     "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
     "url": "https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml",
     "published": "2026-12-04",
@@ -187,12 +194,5 @@
     "published": "2026-12-01",
     "publisher": "英伟达官方",
     "bucket": "AI与科技前沿"
-  },
-  {
-    "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
-    "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
-    "published": "2026-11-30",
-    "publisher": "英伟达官方",
-    "bucket": "芯片与硬件"
   }
 ]
