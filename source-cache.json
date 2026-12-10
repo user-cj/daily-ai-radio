@@ -1,5 +1,12 @@
 [
   {
+    "title": "工业和信息化部办公厅关于开展电子认证业务规则规范合规改造检查工作的通知",
+    "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_cbbf7c11a69f4815b68d3ccfedea8674.html",
+    "published": "2026-12-10",
+    "publisher": "工业和信息化部",
+    "bucket": "芯片与硬件"
+  },
+  {
     "title": "Samsung Advances AI RAN in Korea on the Road to 6G",
     "url": "https://news.samsung.com/global/samsung-advances-ai-ran-in-korea-on-the-road-to-6g",
     "published": "2026-12-09",
@@ -59,62 +66,6 @@
     "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
     "published": "2026-12-03",
-    "publisher": "英伟达官方",
-    "bucket": "AI与科技前沿"
-  },
-  {
-    "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-    "published": "2026-12-02",
-    "publisher": "英伟达官方",
-    "bucket": "AI与科技前沿"
-  },
-  {
-    "title": "海光信息：海光信息技术股份有限公司关于以集中竞价交易方式回购公司股份的进展公告",
-    "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225699501.PDF",
-    "published": "2026-12-02",
-    "publisher": "巨潮资讯披露：海光信息",
-    "bucket": "A股与公司公告"
-  },
-  {
-    "title": "中际旭创：关于回购公司股份的进展公告",
-    "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225699084.PDF",
-    "published": "2026-12-02",
-    "publisher": "巨潮资讯披露：中际旭创",
-    "bucket": "A股与公司公告"
-  },
-  {
-    "title": "2026年1—10月电子信息制造业运行情况",
-    "url": "https://www.miit.gov.cn/gxsj/tjfx/dzxx/art/2026/art_57f0dbad17e14e5c8863bcf68d37ba43.html",
-    "published": "2026-12-02",
-    "publisher": "工业和信息化部",
-    "bucket": "芯片与硬件"
-  },
-  {
-    "title": "工业和信息化部中小企业局关于印发《中小企业人工智能应用参考读本（2026年版）》的通知",
-    "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_ddb02ef652214ee1b6d94df2d2195b23.html",
-    "published": "2026-12-02",
-    "publisher": "工业和信息化部",
-    "bucket": "芯片与硬件"
-  },
-  {
-    "title": "《中小企业人工智能应用参考读本（2026年版）》解读",
-    "url": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_871fde43a37c42e6aac526b8ac514dcf.html",
-    "published": "2026-12-02",
-    "publisher": "工业和信息化部",
-    "bucket": "芯片与硬件"
-  },
-  {
-    "title": "工业和信息化部办公厅关于开展“智赋万企”人工智能赋能中小企业全国行活动的通知",
-    "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_0e15e841adaf44da8a6f8f9e43539d8b.html",
-    "published": "2026-12-02",
-    "publisher": "工业和信息化部",
-    "bucket": "芯片与硬件"
-  },
-  {
-    "title": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
-    "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
-    "published": "2026-12-02",
     "publisher": "英伟达官方",
     "bucket": "AI与科技前沿"
   }
