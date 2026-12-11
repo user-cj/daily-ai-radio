@@ -1,5 +1,19 @@
 [
   {
+    "title": "关于公开征求《半导体器件的机械标准化 第4部分：半导体器件封装外形的分类和编码体系》等20项推荐性国家标准报批意见的公示",
+    "url": "https://www.miit.gov.cn/gzcy/yjzj/art/2026/art_46c7c2bab41a4b509d47dba501fa832e.html",
+    "published": "2026-12-11",
+    "publisher": "工业和信息化部",
+    "bucket": "芯片与硬件"
+  },
+  {
+    "title": "电器电子产品有害物质限制使用（中国RoHS）信息报送情况（截至2026年11月30日）",
+    "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_507c3eb8d0ee441ea4f01c7743052cba.html",
+    "published": "2026-12-11",
+    "publisher": "工业和信息化部",
+    "bucket": "芯片与硬件"
+  },
+  {
     "title": "工业和信息化部办公厅关于开展电子认证业务规则规范合规改造检查工作的通知",
     "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_cbbf7c11a69f4815b68d3ccfedea8674.html",
     "published": "2026-12-10",
@@ -47,26 +61,5 @@
     "published": "2026-12-04",
     "publisher": "中国证监会",
     "bucket": "A股与政策"
-  },
-  {
-    "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-    "published": "2026-12-03",
-    "publisher": "英伟达官方",
-    "bucket": "AI与科技前沿"
-  },
-  {
-    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-    "published": "2026-12-03",
-    "publisher": "英伟达官方",
-    "bucket": "AI与科技前沿"
-  },
-  {
-    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-    "published": "2026-12-03",
-    "publisher": "英伟达官方",
-    "bucket": "AI与科技前沿"
   }
 ]
