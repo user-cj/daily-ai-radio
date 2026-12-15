@@ -1,5 +1,19 @@
 [
   {
+    "title": "[CES Innovation Awards® 2027 Honoree] UFS 5.0: The Industry’s First Next-Generation Storage Solution Optimized for On-Device AI",
+    "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai",
+    "published": "2026-12-15",
+    "publisher": "三星电子官方",
+    "bucket": "芯片与硬件"
+  },
+  {
+    "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+    "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+    "published": "2026-12-14",
+    "publisher": "英伟达官方",
+    "bucket": "AI与科技前沿"
+  },
+  {
     "title": "关于公开征求《半导体器件的机械标准化 第4部分：半导体器件封装外形的分类和编码体系》等20项推荐性国家标准报批意见的公示",
     "url": "https://www.miit.gov.cn/gzcy/yjzj/art/2026/art_46c7c2bab41a4b509d47dba501fa832e.html",
     "published": "2026-12-11",
@@ -33,19 +47,5 @@
     "published": "2026-12-09",
     "publisher": "三星电子官方",
     "bucket": "芯片与硬件"
-  },
-  {
-    "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-    "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-    "published": "2026-12-08",
-    "publisher": "英伟达官方",
-    "bucket": "AI与科技前沿"
-  },
-  {
-    "title": "中际旭创：关于回购股份注销完成暨股份变动公告",
-    "url": "https://static.cninfo.com.cn/finalpage/2026-12-07/1225712494.PDF",
-    "published": "2026-12-07",
-    "publisher": "巨潮资讯披露：中际旭创",
-    "bucket": "A股与公司公告"
   }
 ]
