@@ -1,7 +1,35 @@
 [
   {
+    "title": "[Infographic] From Smart TV to AI Screens: Samsung Opens a New Chapter for Television",
+    "url": "https://news.samsung.com/global/infographic-from-smart-tv-to-ai-screens-samsung-opens-a-new-chapter-for-television",
+    "published": "2026-12-23",
+    "publisher": "三星电子官方",
+    "bucket": "芯片与硬件"
+  },
+  {
     "title": "[Editorial] Trust: The Foundation of a True AI Companion",
     "url": "https://news.samsung.com/global/editorial-trust-the-foundation-of-a-true-ai-companion",
+    "published": "2026-12-22",
+    "publisher": "三星电子官方",
+    "bucket": "芯片与硬件"
+  },
+  {
+    "title": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
+    "url": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027",
+    "published": "2026-12-22",
+    "publisher": "三星电子官方",
+    "bucket": "芯片与硬件"
+  },
+  {
+    "title": "[Video] [CES 2027] Samsung To Unveil the Next Chapter of Bespoke AI at The First Look 2027",
+    "url": "https://news.samsung.com/global/video-ces-2027-samsung-to-unveil-the-next-chapter-of-bespoke-ai-at-the-first-look-2027",
+    "published": "2026-12-22",
+    "publisher": "三星电子官方",
+    "bucket": "芯片与硬件"
+  },
+  {
+    "title": "[CES Innovation Awards® 2027 Honoree] LPDDR5X SOCAMM2: A Compact AI Server Module Powered by Low-Power Mobile Memory",
+    "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory",
     "published": "2026-12-22",
     "publisher": "三星电子官方",
     "bucket": "芯片与硬件"
@@ -31,13 +59,6 @@
     "title": "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
     "url": "https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution",
     "published": "2026-12-16",
-    "publisher": "三星电子官方",
-    "bucket": "芯片与硬件"
-  },
-  {
-    "title": "[CES Innovation Awards® 2027 Honoree] UFS 5.0: The Industry’s First Next-Generation Storage Solution Optimized for On-Device AI",
-    "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai",
-    "published": "2026-12-15",
     "publisher": "三星电子官方",
     "bucket": "芯片与硬件"
   }
